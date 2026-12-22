@@ -7,8 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-# Junteng Liu
-
 I am a first-year Ph.D. candidate in Computer Science at the Hong Kong University of Science and Technology (HKUST), advised by Professor Junxian He in the HKUST NLP Group. My research focuses on natural language processing and machine learning.
 
 ## Contact
